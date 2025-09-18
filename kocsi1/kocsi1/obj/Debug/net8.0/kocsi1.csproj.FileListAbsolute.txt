@@ -1,0 +1,14 @@
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\bin\Debug\net8.0\kocsi1.exe
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\bin\Debug\net8.0\kocsi1.deps.json
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\bin\Debug\net8.0\kocsi1.runtimeconfig.json
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\bin\Debug\net8.0\kocsi1.dll
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\bin\Debug\net8.0\kocsi1.pdb
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\kocsi1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\kocsi1.AssemblyInfoInputs.cache
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\kocsi1.AssemblyInfo.cs
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\kocsi1.csproj.CoreCompileInputs.cache
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\kocsi1.dll
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\refint\kocsi1.dll
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\kocsi1.pdb
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\kocsi1.genruntimeconfig.cache
+C:\Users\csuka.robert.kristof\source\repos\kocsi1\kocsi1\obj\Debug\net8.0\ref\kocsi1.dll
